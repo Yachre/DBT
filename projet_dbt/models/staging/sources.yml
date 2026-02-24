@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+    - name: projet_dbt
+      schema: projet_dbt
+
+      tables:
+        - name: raw_customers

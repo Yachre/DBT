@@ -1,0 +1,12 @@
+version: 2
+
+models:
+    - name: stg_orders
+      columns:
+        - name: Orders_id
+        - name: Order_date
+        - name: HTT
+        - name: Taxe
+        - name: Store_id
+        - name: Customer_id
+        - name: TTC

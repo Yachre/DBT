@@ -4,9 +4,24 @@ models:
     - name: stg_orders
       columns:
         - name: Orders_id
+          tests:
+            - not_null
+            - unique
         - name: Order_date
+          tests:
+            - not_null
         - name: HTT
+          tests:
+            - not_null
         - name: Taxe
+          tests:
+            - not_null
         - name: Store_id
+          tests:
+            - not_null
         - name: Customer_id
+          tests:
+            - not_null
         - name: TTC
+          tests:
+            - not_null
